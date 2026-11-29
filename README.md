@@ -41,6 +41,11 @@ Based in Italy. Open to remote collaboration across Europe, EMEA and worldwide.
 
 ## Selected Work
 
+- **Feedback Compiler** — a privacy-first local workspace for turning scattered team feedback into a reviewable next move (Node.js, local Ollama). [Live demo](https://mathcat0000.github.io/feedback-compiler/?demo=public) · [Code](https://github.com/MathCat0000/feedback-compiler)
+- **Personal Finance App** — a framework-free, modular JavaScript implementation of the Frontend Mentor Personal Finance App challenge. [Live demo](https://mathcat0000.github.io/personal-finance-app-modulare/app.html#/overview) · [Code](https://github.com/MathCat0000/personal-finance-app-modulare)
+- **H-OS Event Coordinator** — a campus event coordinator (Python and Node.js) built at Hacktoberfest 26 @ H-FARM. [Live demo](https://mathcat0000.github.io/hos-event-coordinator/) · [Code](https://github.com/MathCat0000/hos-event-coordinator)
+- **AxonLA** — a compact C17 linear algebra library with aligned memory, SIMD-aware kernels, solvers, tests and benchmarks. [Code](https://github.com/MathCat0000/axonla)
+
 ### Personal Profile
 
 An evidence-aware profile system that separates observed outcomes from durable
