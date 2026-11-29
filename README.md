@@ -2,97 +2,67 @@
 
 # Marcello Betti
 
-### Frontend Product Engineer building measurable, accessible web products.
+### Frontend Product Engineer · AI · Intelligence
 
-<p>
-  <a href="#about">About</a> ·
-  <a href="#focus">Focus</a> ·
-  <a href="#selected-work">Selected Work</a> ·
-  <a href="#principles">Principles</a> ·
-  <a href="#connect">Connect</a>
-</p>
+**[Portfolio — marcellobetti.dev](https://marcellobetti.dev/)**
 
-[![Frontend](https://img.shields.io/badge/Frontend-Product%20Engineering-111827?style=flat-square)](https://marcellobetti.dev/)
-[![Location](https://img.shields.io/badge/Location-Italy-1f2937?style=flat-square)](https://marcellobetti.dev/)
-[![Open to](https://img.shields.io/badge/Open%20to-Remote%20EU%20%2F%20EMEA-374151?style=flat-square)](https://www.linkedin.com/in/marcello-b-a224a3208/)
+[LinkedIn](https://www.linkedin.com/in/marcello-b-a224a3208/) ·
+[GitHub](https://github.com/MathCat0000) ·
+[X](https://x.com/MathCat0000) ·
+[dev.to](https://dev.to/mathcat0000) ·
+[Email](mailto:landing.fast0@gmail.com)
 
 </div>
 
 ## About
 
-I build web interfaces and small software systems with a focus on clarity,
-measurability and verifiable outcomes.
+**Ideas to digital experiences.**
 
-My work combines frontend engineering with product thinking: understanding
-requirements, modelling ownership and state, handling failure modes, and
-validating results through tests, accessibility checks, builds and real usage.
+I connect software, applied AI, design and research to turn complex information into useful digital products. I build clear, reliable websites, frontend applications and content systems for teams, organisations and institutions.
 
-Based in Italy. Open to remote collaboration across Europe, EMEA and worldwide.
+Clarity drives my work. I work autonomously across software, applied AI, design and research, taking products from complex requirements to production. First-principles thinking connects implementation, evidence and business decisions.
+
+Italian · native / English · Cambridge B2. Based in Italy. Open to remote collaboration across Europe, EMEA and worldwide.
 
 ## Focus
 
-| Area | Current focus |
-| --- | --- |
-| Web foundations | HTML, CSS, JavaScript, Git and GitHub |
-| Frontend engineering | React and TypeScript |
-| Product quality | Testing, accessibility, performance and deployment |
-| Full-stack trajectory | Node.js, Python, SQL, PostgreSQL and REST APIs |
-| Professional practice | Code review, teamwork, technical feedback and public proof |
+- **Web apps** — typed state, reusable views and clear user flows for products people use.
+- **Websites** — responsive, accessible websites with a clear message and a clear next step.
+- **Editorial systems** — structured content that connects programmes, places and information.
+- **Digital products** — requirements, interfaces and integrations brought together into one working system.
+
+The work sits in four connected areas: software and AI, design and product, marketing and growth, and research and intelligence. Applied work, inspectable prototypes and professional training are documented on the [portfolio](https://marcellobetti.dev/#capabilities).
 
 ## Selected Work
 
+Case studies: [marcellobetti.dev](https://marcellobetti.dev/#work)
+
 - **Expense Splitter** — a frontend product for splitting shared costs with flexible splits, multi-currency balances, and clear settlements (React 19, TypeScript, Vite, Vitest, big.js). [Live demo](https://mathcat0000.github.io/expense-splitter/) · [Code](https://github.com/MathCat0000/expense-splitter)
-- **Feedback Compiler** — a privacy-first local workspace for turning scattered team feedback into a reviewable next move (Node.js, local Ollama). [Live demo](https://mathcat0000.github.io/feedback-compiler/?demo=public) · [Code](https://github.com/MathCat0000/feedback-compiler)
-- **Personal Finance App** — a framework-free, modular JavaScript implementation of the Frontend Mentor Personal Finance App challenge. [Live demo](https://mathcat0000.github.io/personal-finance-app-modulare/app.html#/overview) · [Code](https://github.com/MathCat0000/personal-finance-app-modulare)
-- **H-OS Event Coordinator** — a campus event coordinator (Python and Node.js) built at Hacktoberfest 26 @ H-FARM. [Live demo](https://mathcat0000.github.io/hos-event-coordinator/) · [Code](https://github.com/MathCat0000/hos-event-coordinator)
-- **AxonLA** — a compact C17 linear algebra library with aligned memory, SIMD-aware kernels, solvers, tests and benchmarks. [Code](https://github.com/MathCat0000/axonla)
+- **Via Flaminia Festival** — a cultural website that makes a distributed seven-municipality programme readable as one editorial experience (React, Vite). [Live site](https://www.viaflaminiafestival.com/) · [Case study](https://marcellobetti.dev/work/via-flaminia-festival/)
+- **Personal Finance App** — a framework-free application used to make frontend architecture visible and testable (JavaScript, ES modules). [Live demo](https://mathcat0000.github.io/personal-finance-app-modulare/app.html#/overview) · [Code](https://github.com/MathCat0000/personal-finance-app-modulare)
+- **Feedback Compiler** — a local-first workspace for compiling fragmented feedback into reviewable, source-linked work (React, Vite, Node.js, Ollama). [Live demo](https://mathcat0000.github.io/feedback-compiler/?demo=public) · [Code](https://github.com/MathCat0000/feedback-compiler)
+- **Sfere di Luce** — a digital-commercial ecosystem connecting offer, booking, payments, delivery and measurement (WordPress, WooCommerce). [Live site](https://www.sferediluce.it/) · [Case study](https://marcellobetti.dev/work/sfere-di-luce/)
+- **AxonLA** — a C17 linear algebra library with explicit ownership, numerical building blocks, tests and benchmarks. [Code](https://github.com/MathCat0000/axonla)
+- **FitPages** — a focused landing page where structure and the next action are the main product decisions (HTML, CSS, JavaScript). [Live site](https://fitpages.netlify.app/) · [Case study](https://marcellobetti.dev/work/fitpages/)
+- **H-OS Event Coordinator** — a Hacktoberfest prototype at H-FARM connecting event changes, room-conflict checks and human approval (React, Vite, Python). [Live demo](https://mathcat0000.github.io/hos-event-coordinator/) · [Code](https://github.com/MathCat0000/hos-event-coordinator)
+- **IANO Betti** — a collage-led artist website that turns a sound identity into a responsive, bilingual frontend (HTML, CSS, JavaScript, Vite). [Live site](https://www.ianobetti.com/) · [Case study](https://marcellobetti.dev/work/iano-betti/)
 
-### Personal Profile
+## Stack
 
-An evidence-aware profile system that separates observed outcomes from durable
-skill evidence and keeps changes explicit and reviewable.
+JavaScript, TypeScript, React, HTML, CSS, Tailwind CSS, Vite, Node.js, Python, C17, Vitest, Git, GitHub Pages, Netlify and Ollama.
 
-### Opportunity Engine
+Design tools include Figma and Canva. Delivered commercial work also uses WordPress, WooCommerce and Stripe. The complete stack, methods and training are on the [portfolio](https://marcellobetti.dev/#capabilities).
 
-A local, auditable engine for discovering and evaluating structured professional
-opportunities without turning rankings into automatic decisions.
+## Training
 
-### Event Engine
+- University of Bologna — Computer Engineering (dropout)
+- Google — Digital Marketing & E-commerce Professional Certificate · 09/2025
+- Y Combinator — Startup School, completed founder curriculum · 09/2025
 
-A deterministic workflow for reconciling events, preserving source provenance
-and deriving a calendar only from explicitly confirmed commitments.
-
-## How I Work
-
-- Start from the user or product requirement.
-- Make ownership, state transitions and failure modes explicit.
-- Prefer small, testable changes over broad abstractions.
-- Treat accessibility, reliability and measurement as part of the feature.
-- Distinguish demonstrated capability from current learning.
-- Document decisions so the result can be inspected and reproduced.
-
-## Principles
-
-> Good software is not only code that runs. It is code whose behaviour,
-> constraints and evidence can be understood by somebody else.
-
-I value practical proof over technology lists: a working repository, a clear
-explanation, a changed requirement, a diagnosed failure and a verified result.
-
-## Current Direction
-
-Building toward a stronger frontend and product engineering profile through
-focused React and TypeScript work, deeper testing and accessibility practice,
-and full-stack projects that produce visible, reproducible evidence.
+Completed coursework in React, Advanced React and Google Technical Writing. Founder curriculum also includes Startup Geeks.
 
 ## Connect
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/marcello-b-a224a3208/)
+Have a project, a role or a collaboration in mind? Send me the context.
 
-[![Website](https://img.shields.io/badge/Website-Visit-111827?style=flat-square&logo=google-chrome&logoColor=white)](https://marcellobetti.dev/)
-
-<div align="center">
-
-<sub>Designed around clarity, evidence and useful software.</sub>
-
-</div>
+**[marcellobetti.dev](https://marcellobetti.dev/)** · [landing.fast0@gmail.com](mailto:landing.fast0@gmail.com) · [LinkedIn](https://www.linkedin.com/in/marcello-b-a224a3208/) · [GitHub](https://github.com/MathCat0000) · [X](https://x.com/MathCat0000) · [dev.to](https://dev.to/mathcat0000)
