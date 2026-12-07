@@ -2,7 +2,9 @@
 
 # Marcello Betti
 
-### Frontend Product Engineer · AI · Intelligence
+### Software developer building clear, reliable web applications. Based in Italy, open to remote work.
+
+Now: opening the [Expense Splitter architecture roadmap (React → Django + PostgreSQL)](https://github.com/MathCat0000/expense-splitter/pull/1) to external review
 
 **[Portfolio — marcellobetti.dev](https://marcellobetti.dev/)**
 
@@ -41,7 +43,6 @@ Case studies: [marcellobetti.dev](https://marcellobetti.dev/#work)
 - **Via Flaminia Festival** — a cultural website that makes a distributed seven-municipality programme readable as one editorial experience (React, Vite). [Live site](https://www.viaflaminiafestival.com/) · [Case study](https://marcellobetti.dev/work/via-flaminia-festival/)
 - **Personal Finance App** — a framework-free application used to make frontend architecture visible and testable (JavaScript, ES modules). [Live demo](https://mathcat0000.github.io/personal-finance-app-modulare/app.html#/overview) · [Code](https://github.com/MathCat0000/personal-finance-app-modulare)
 - **Feedback Compiler** — a local-first workspace for compiling fragmented feedback into reviewable, source-linked work (React, Vite, Node.js, Ollama). [Live demo](https://mathcat0000.github.io/feedback-compiler/?demo=public) · [Code](https://github.com/MathCat0000/feedback-compiler)
-- **Sfere di Luce** — a digital-commercial ecosystem connecting offer, booking, payments, delivery and measurement (WordPress, WooCommerce). [Live site](https://www.sferediluce.it/) · [Case study](https://marcellobetti.dev/work/sfere-di-luce/)
 - **AxonLA** — a C17 linear algebra library with explicit ownership, numerical building blocks, tests and benchmarks. [Code](https://github.com/MathCat0000/axonla)
 - **FitPages** — a focused landing page where structure and the next action are the main product decisions (HTML, CSS, JavaScript). [Live site](https://fitpages.netlify.app/) · [Case study](https://marcellobetti.dev/work/fitpages/)
 - **H-OS Event Coordinator** — a Hacktoberfest prototype at H-FARM connecting event changes, room-conflict checks and human approval (React, Vite, Python). [Live demo](https://mathcat0000.github.io/hos-event-coordinator/) · [Code](https://github.com/MathCat0000/hos-event-coordinator)
@@ -50,6 +51,8 @@ Case studies: [marcellobetti.dev](https://marcellobetti.dev/#work)
 ## Stack
 
 JavaScript, TypeScript, React, HTML, CSS, Tailwind CSS, Vite, Node.js, Python, C17, Vitest, Git, GitHub Pages, Netlify and Ollama.
+
+**Core stack:** React, TypeScript, JavaScript, Vite, Vitest, Python, SQL, PostgreSQL, Ollama.
 
 Design tools include Figma and Canva. Delivered commercial work also uses WordPress, WooCommerce and Stripe. The complete stack, methods and training are on the [portfolio](https://marcellobetti.dev/#capabilities).
 
